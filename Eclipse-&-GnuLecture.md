@@ -5,7 +5,7 @@
   * [Infinitest](http://marketplace.eclipse.org/content/infinitest)
   * [MoreUnit](http://marketplace.eclipse.org/content/moreunit)
  * Test coverage 
-  * http://marketplace.eclipse.org/content/eclemma-java-code-coverage
+  * [EclEMMA](http://marketplace.eclipse.org/content/eclemma-java-code-coverage)
  * Documentation Java
   * [JavaAutoDoc](http://marketplace.eclipse.org/content/jautodoc)
  * Translations
