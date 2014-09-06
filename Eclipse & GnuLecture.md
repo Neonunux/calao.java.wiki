@@ -3,6 +3,8 @@
 ### Dependencies management
 
  * [Maven](http://marketplace.eclipse.org/content/maven-integration-eclipse-luna-and-newer)
+  * item 1
+  * item 1
 
 ### Continuous integration
 
