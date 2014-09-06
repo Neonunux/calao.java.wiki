@@ -1,12 +1,9 @@
 ## Usefull plugins
-
  * Dependencies management
   * [Maven](http://marketplace.eclipse.org/content/maven-integration-eclipse-luna-and-newer)
-
  * Continuous integration
   * [Infinitest](http://marketplace.eclipse.org/content/infinitest)
   * [MoreUnit](http://marketplace.eclipse.org/content/moreunit)
-
  * Test coverage 
   * http://marketplace.eclipse.org/content/eclemma-java-code-coverage
  * Documentation Java
