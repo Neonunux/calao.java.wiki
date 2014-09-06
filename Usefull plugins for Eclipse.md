@@ -1,4 +1,3 @@
-## Usefull plugins
  * Dependencies management
   * [Maven](http://marketplace.eclipse.org/content/maven-integration-eclipse-luna-and-newer)
  * Continuous integration
