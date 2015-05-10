@@ -1,1 +1,1 @@
-Welcome to the gnuLecture wiki!
+Welcome in Calao wiki!
