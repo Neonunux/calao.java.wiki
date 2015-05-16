@@ -15,5 +15,6 @@
  * Github Mylyn integration
  * Moonrise UI Theme (Dark theme for eyes resting)
  * Pratically Macro (keyboard macro features)
- * Properties editor
+ * Properties editor 
+  * [MultiProperties](https://marketplace.eclipse.org/content/multiproperties)
 
