@@ -1,1 +1,1 @@
-gnu Lecture is part of GNU Project
+Calao is part of GNU Project
