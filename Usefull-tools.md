@@ -15,9 +15,7 @@
   * [Markdown](http://www.winterwell.com/software/markdown-editor.php)
  * Github Mylyn integration
  * Moonrise UI Theme (Dark theme for eyes resting)
-## Maven
-
  * Pratically Macro (keyboard macro features)
  * Properties editor 
   * [MultiProperties](https://marketplace.eclipse.org/content/multiproperties)
-
+## Maven
