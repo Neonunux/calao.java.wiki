@@ -18,4 +18,5 @@
  * Pratically Macro (keyboard macro features)
  * Properties editor 
   * [MultiProperties](https://marketplace.eclipse.org/content/multiproperties)
+
 ## Maven
