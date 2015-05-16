@@ -20,3 +20,4 @@
   * [MultiProperties](https://marketplace.eclipse.org/content/multiproperties)
 
 ## Maven
+ * [NSIS exe maker](http://mojo.codehaus.org/nsis-maven-plugin/compile-mojo.html)
